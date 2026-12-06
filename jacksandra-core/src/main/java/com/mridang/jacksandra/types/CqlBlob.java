@@ -18,6 +18,11 @@ public class CqlBlob implements Serializable {
         this.bytes = bytes;
     }
 
+    /**
+     * Returns the bytes of this blob.
+     *
+     * @return the bytes.
+     */
     @SuppressFBWarnings("EI_EXPOSE_REP")
     public byte[] getBytes() {
         return bytes;
