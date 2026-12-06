@@ -22,7 +22,7 @@ import java.util.function.UnaryOperator;
  * @author mridang
  */
 @SuppressWarnings("NullableProblems")
-public class FrozenList<E> implements List<E>, Frozen, Serializable {
+public class FrozenList<E, K> implements List<E>, Frozen, Serializable {
 
     private final List<E> backingList;
 
@@ -130,7 +130,7 @@ public class FrozenList<E> implements List<E>, Frozen, Serializable {
 
         if (!(o instanceof FrozenList)) return false;
 
-        FrozenList<?> that = (FrozenList<?>) o;
+        FrozenList<?, ?> that = (FrozenList<?, ?>) o;
 
         return Objects.equals(backingList, that.backingList);
     }
