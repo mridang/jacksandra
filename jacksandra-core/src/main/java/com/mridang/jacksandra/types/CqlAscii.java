@@ -8,6 +8,8 @@ import java.util.Objects;
  */
 public class CqlAscii implements Serializable {
 
+    public static final CqlAscii EMPTY = new CqlAscii("");
+
     private final String string;
 
     public CqlAscii(String string) {
