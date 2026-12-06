@@ -10,5 +10,7 @@ public abstract class CqlValue {
      *
      * @return a short description of the value.
      */
-    public abstract String describe();
+    public String describe() {
+        return "value";
+    }
 }
