@@ -16,7 +16,7 @@ public class CqlAscii implements Serializable {
         this.string = string;
     }
 
-    public static CqlAscii valueOf(String s) {
+    public CqlAscii valueOf(String s) {
         return new CqlAscii(s);
     }
 
