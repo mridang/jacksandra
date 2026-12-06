@@ -3,7 +3,7 @@ package com.mridang.jacksandra.types;
 /**
  * A value of a CQL type that can describe itself.
  */
-public abstract class CqlValue {
+public abstract sealed class CqlValue permits CqlAscii {
 
     /**
      * Describes this value.
