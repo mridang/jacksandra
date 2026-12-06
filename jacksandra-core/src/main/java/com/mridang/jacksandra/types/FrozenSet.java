@@ -28,8 +28,8 @@ public class FrozenSet<E extends CharSequence> implements Set<E>, Frozen, Serial
         this(new HashSet<>());
     }
 
-    public FrozenSet(Set<E> backingSet) {
-        this.backingSet = backingSet;
+    public FrozenSet(Set<E> elements) {
+        this.backingSet = elements;
     }
 
     public int depth() {
