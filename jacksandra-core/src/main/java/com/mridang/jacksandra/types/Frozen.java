@@ -11,4 +11,6 @@ public interface Frozen {
     default String marker() {
         return "frozen";
     }
+
+    int depth();
 }

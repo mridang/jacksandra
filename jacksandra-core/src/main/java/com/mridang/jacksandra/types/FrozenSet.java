@@ -32,6 +32,10 @@ public class FrozenSet<E> implements Set<E>, Frozen, Serializable {
         this.backingSet = backingSet;
     }
 
+    public int depth() {
+        return size();
+    }
+
     @Override
     public int size() {
         return backingSet.size();

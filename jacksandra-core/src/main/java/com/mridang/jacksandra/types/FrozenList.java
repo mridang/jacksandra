@@ -35,6 +35,10 @@ public class FrozenList<E> implements List<E>, Frozen, Serializable {
         this.backingList = backingList;
     }
 
+    public int depth() {
+        return size();
+    }
+
     @Override
     public int size() {
         return backingList.size();
