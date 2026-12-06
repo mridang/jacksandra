@@ -1,5 +1,6 @@
 package com.mridang.jacksandra.types;
 
+import java.io.IOException;
 import java.io.Serializable;
 import java.util.Objects;
 
@@ -16,7 +17,7 @@ public class CqlAscii implements Serializable {
         this.string = string;
     }
 
-    public static CqlAscii valueOf(String s) {
+    public static CqlAscii valueOf(String s) throws IOException {
         return new CqlAscii(s);
     }
 
