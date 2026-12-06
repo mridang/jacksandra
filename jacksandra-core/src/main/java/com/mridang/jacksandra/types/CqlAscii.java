@@ -12,8 +12,8 @@ public class CqlAscii extends CqlValue implements Serializable {
 
     private final String string;
 
-    public CqlAscii(CharSequence string) {
-        this.string = string == null ? null : string.toString();
+    public CqlAscii(String string) {
+        this.string = string;
     }
 
     public static CqlAscii valueOf(String s) {
