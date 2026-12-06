@@ -5,5 +5,6 @@ package com.mridang.jacksandra.types;
  */
 public enum CqlKind {
     ASCII,
-    BLOB
+    BLOB,
+    TIMEUUID
 }
