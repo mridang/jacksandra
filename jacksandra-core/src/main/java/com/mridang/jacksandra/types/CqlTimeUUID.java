@@ -12,7 +12,7 @@ public class CqlTimeUUID implements Serializable {
         this.uuid = uuid;
     }
 
-    public UUID getUUID() {
+    public UUID uuid() {
         return uuid;
     }
 
@@ -33,6 +33,6 @@ public class CqlTimeUUID implements Serializable {
 
     @Override
     public String toString() {
-        return getUUID().toString();
+        return uuid().toString();
     }
 }

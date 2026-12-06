@@ -20,6 +20,6 @@ public class CqlTimeUUIDCodec extends MappingCodec<UUID, CqlTimeUUID> {
 
     @Override
     protected UUID outerToInner(CqlTimeUUID value) {
-        return value == null ? null : value.getUUID();
+        return value == null ? null : value.uuid();
     }
 }
