@@ -20,7 +20,7 @@ public class CqlAscii extends CqlValue implements Serializable {
         return new CqlAscii(s);
     }
 
-    protected boolean isEmpty() {
+    public boolean isEmpty() {
         return string == null || string.isEmpty();
     }
 
