@@ -121,7 +121,7 @@ public class CqlDuration implements TemporalAmount, Serializable {
      * @return an instance of the duration object
      * @throws IllegalArgumentException if the values are not all negative or all positive
      */
-    public static CqlDuration newInstance(int months, int days, long nanoseconds) {
+    public static CqlDuration newInstance(int months, int days, long nanoseconds, boolean validate) {
         return new CqlDuration(months, days, nanoseconds);
     }
 
