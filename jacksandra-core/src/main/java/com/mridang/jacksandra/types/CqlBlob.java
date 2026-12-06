@@ -23,6 +23,10 @@ public class CqlBlob implements Serializable {
         return bytes;
     }
 
+    public boolean matches(byte[] other) {
+        return Arrays.equals(bytes, other);
+    }
+
     @Override
     public boolean equals(Object o) {
         if (this == o) return true;
