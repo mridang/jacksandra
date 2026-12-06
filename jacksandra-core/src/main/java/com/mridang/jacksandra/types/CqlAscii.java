@@ -6,7 +6,7 @@ import java.util.Objects;
 /**
  * An ASCII string, as stored in a CQL ascii column.
  */
-public non-sealed class CqlAscii extends CqlValue implements Serializable {
+public class CqlAscii extends CqlValue implements Serializable {
 
     public static final int MAX_SIZE = 255;
 
