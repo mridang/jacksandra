@@ -23,7 +23,7 @@ public class CqlBlob implements Serializable {
         return bytes;
     }
 
-    public boolean matches(byte[] other) {
+    public boolean matches(byte[] other, boolean strict) {
         return Arrays.equals(bytes, other);
     }
 
