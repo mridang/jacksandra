@@ -20,7 +20,7 @@ public class CqlAscii implements Serializable {
         return new CqlAscii(s);
     }
 
-    public String getString() {
+    public CharSequence getString() {
         return string;
     }
 

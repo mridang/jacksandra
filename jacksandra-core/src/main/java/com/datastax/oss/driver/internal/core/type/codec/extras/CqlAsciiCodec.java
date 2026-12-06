@@ -18,6 +18,6 @@ public class CqlAsciiCodec extends MappingCodec<String, CqlAscii> {
 
     @Override
     protected String outerToInner(CqlAscii value) {
-        return value == null ? null : value.getString();
+        return value == null ? null : value.getString().toString();
     }
 }
