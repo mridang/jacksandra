@@ -24,7 +24,7 @@ public class CqlAscii extends CqlValue implements Serializable {
         return string == null || string.isEmpty();
     }
 
-    private String rawValue() {
+    public String rawValue() {
         return string;
     }
 
