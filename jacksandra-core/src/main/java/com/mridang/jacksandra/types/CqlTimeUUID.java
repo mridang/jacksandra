@@ -4,7 +4,7 @@ import java.io.Serializable;
 import java.util.Objects;
 import java.util.UUID;
 
-public class CqlTimeUUID implements Serializable {
+public final class CqlTimeUUID implements Serializable {
 
     private final UUID uuid;
 
