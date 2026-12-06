@@ -16,6 +16,10 @@ public class CqlAscii implements Serializable {
         this.string = string;
     }
 
+    public static CqlAscii valueOf(String s) {
+        return new CqlAscii(s);
+    }
+
     public String getString() {
         return string;
     }
