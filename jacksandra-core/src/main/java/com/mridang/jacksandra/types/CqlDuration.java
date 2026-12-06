@@ -310,7 +310,7 @@ public class CqlDuration implements TemporalAmount, Serializable {
      *
      * @return the number of days in this duration.
      */
-    public int getDays() {
+    public long getDays() {
         return days;
     }
 
