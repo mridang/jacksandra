@@ -7,4 +7,8 @@ package com.mridang.jacksandra.types;
  * @author mridang
  */
 public interface Frozen {
+
+    default String marker() {
+        return "frozen";
+    }
 }
