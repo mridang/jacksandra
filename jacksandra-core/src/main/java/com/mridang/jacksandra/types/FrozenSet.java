@@ -19,7 +19,7 @@ import java.util.Spliterator;
  * @author mridang
  */
 @SuppressWarnings("NullableProblems")
-public class FrozenSet<E> implements Set<E>, Frozen, Serializable {
+public class FrozenSet<E extends CharSequence> implements Set<E>, Frozen, Serializable {
 
     private final Set<E> backingSet;
 
