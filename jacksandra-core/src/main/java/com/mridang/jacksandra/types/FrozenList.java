@@ -28,10 +28,10 @@ public class FrozenList<E> implements List<E>, Frozen, Serializable {
 
     @SuppressWarnings("unused")
     public FrozenList() {
-        this(new ArrayList<>());
+        this(new ArrayList<>(), true);
     }
 
-    public FrozenList(List<E> backingList) {
+    public FrozenList(List<E> backingList, boolean frozen) {
         this.backingList = backingList;
     }
 
