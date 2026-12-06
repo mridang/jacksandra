@@ -8,7 +8,7 @@ import java.util.Objects;
  */
 public class CqlAscii implements Serializable {
 
-    public static final int MAX_LENGTH = 255;
+    public static final int MAX_SIZE = 255;
 
     private final String string;
 
