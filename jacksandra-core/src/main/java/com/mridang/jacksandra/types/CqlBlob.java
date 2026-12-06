@@ -24,7 +24,7 @@ public class CqlBlob implements Serializable {
      * @return the bytes.
      */
     @SuppressFBWarnings("EI_EXPOSE_REP")
-    public byte[] getBytes() {
+    public final byte[] getBytes() {
         return bytes;
     }
 
