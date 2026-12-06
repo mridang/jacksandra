@@ -9,6 +9,8 @@ import edu.umd.cs.findbugs.annotations.SuppressFBWarnings;
 
 public class CqlBlob implements Serializable {
 
+    public static final int BLOB_LIMIT = 65535;
+
     @SuppressFBWarnings("EI_EXPOSE_REP")
     private final byte[] bytes;
 
