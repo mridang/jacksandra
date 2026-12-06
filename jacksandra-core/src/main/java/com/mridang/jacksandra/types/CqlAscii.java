@@ -3,6 +3,9 @@ package com.mridang.jacksandra.types;
 import java.io.Serializable;
 import java.util.Objects;
 
+/**
+ * An ASCII string, as stored in a CQL ascii column.
+ */
 public class CqlAscii implements Serializable {
 
     private final String string;
