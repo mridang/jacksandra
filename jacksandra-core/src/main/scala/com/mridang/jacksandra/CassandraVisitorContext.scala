@@ -20,7 +20,7 @@ class CassandraVisitorContext extends VisitorContext {
 
   var udts: Map[CqlName, ObjectSchema] = Map.empty
 
-  def addSeenUDT(name: CqlName, schema: ObjectSchema): Unit = {
+  def addSeenUDT(name: String, schema: ObjectSchema): Boolean = {
     udts += (name -> schema)
   }
 

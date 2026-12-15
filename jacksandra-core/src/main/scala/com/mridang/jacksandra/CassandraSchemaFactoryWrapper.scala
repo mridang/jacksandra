@@ -20,7 +20,7 @@ class CassandraSchemaFactoryWrapper
   codecProvider: CodecProvider
 ) extends SchemaFactoryWrapper(_provider, _wrapperFactory) {
 
-  def cassandraVisitorContext: VisitorContext = {
+  def visitorContextFor(name: String): VisitorContext = {
     visitorContext
   }
 
